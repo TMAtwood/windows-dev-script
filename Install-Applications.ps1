@@ -1,11 +1,4 @@
-# Install Chocolatey
-Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
-
 choco feature enable -n allowGlobalConfirmation
-
-# Enable remote desktop and WSL
-Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux -NoRestart
-Enable-RemoteDesktop
 
 # Initiate Hyper-V
 choco install Microsoft-Hyper-V-All -source windowsFeatures
@@ -17,54 +10,86 @@ Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-L
 choco install chocolatey
 choco install boxstarter
 
-choco install openjdk --version 11.0.2.1
-choco install openjdk --version 15.0.1
+choco install nvidia-app
+choco install nvidia-display-driver
 
-choco upgrade openjdk
+choco install git
+choco install git-lfs
+choco install office365business
 
 choco install 7zip.install
-choco install adobe-creative-cloud
-choco install adobereader
-choco install aws-iam-authenticator
+choco install act-cli
+choco install awk
 choco install awscli
 choco install awslambdapscore
 choco install awstools.powershell
 choco install azcopy
 choco install azure-cli
+choco install azure-cosmosdb-emulator
+choco install azure-data-studio
+choco install azure-documentdb-data-migration-tool
 choco install azure-functions-core-tools
+choco install bombardier
+choco install boxstarter.chocolatey
+choco install brave
+choco install calibre
+choco install calibre-dedrm
 choco install ccleaner
 choco install chocolatey-core.extension
-choco install conemu
+choco install chocolatey-dotnetfx.extension
+choco install chocolatey-windowsupdate.extension
+choco install chocolatey-npm.extension
+choco install chocolateypowershell
+choco install chocolatey-os-dependency.extension
+choco install chocolateygui
+choco install chocolatey-visualstudio.extension
+choco install chocolatey-misc-helpers.extension
+choco install chocolatey-preinstaller-checks.extension
+choco install chocolateypackageupdater
+choco install chocolatey.server
+choco install chocolatey-nexus-repo
+choco install chocolateyexplorer
+choco install cmake
+choco install codeql
+choco install cosmosdbexplorer
+choco install crc
 choco install cuda
 choco install curl
-choco install dacfx-18
 choco install datagrip
 choco install dependencywalker
-choco install docker-desktop
-choco install dotnetcore-3.1-sdk
-choco install dotnet-5.0-sdk
+choco install dive
+choco install dnspy
+choco install dotcover
+choco install dotnet-8.0-sdk
+choco install dotnet-9.0-sdk
+choco install dotnet-sdk --pre 
 choco install eclipse
-choco install eksctl
-choco install evernote
+choco install expressvpn
 choco install f.lux
-choco install fciv
+choco install ffmpeg
 choco install fiddler
 choco install filezilla
 choco install firacode
 choco install firefox
-choco install git
-choco install git-lfs
+choco install flyway.commandline
+choco install gawk
+choco install gitversion.portable
 choco install golang
 choco install googlechrome
 choco install gradle
 choco install graphviz
-choco install grammarly
+choco install grammarly-for-windows
 choco install grammarly-chrome
+choco install grammarly-edge
 choco install graphviz
+choco install gzip
 choco install handbrake
 choco install ilspy
+choco install infracost
 choco install intellijidea-ultimate
+choco install jetbrains-rider
 choco install jq
+choco install k6
 choco install k9s
 choco install kindle
 choco install kubernetes-cli
@@ -73,99 +98,111 @@ choco install kubeval
 choco install lastpass
 choco install lastpass-for-applications
 choco install letsencrypt-win-simple
-choco install linqpad5
+choco install linqpad
+choco install logitech-options
 choco install logparser.lizardgui
 choco install malwarebytes
+choco install microsoft-edge
+choco install microsoft-windows-terminal
 choco install microsoftazurestorageexplorer
 choco install minikube
 choco install nano
-choco install netfx-4.7.2-devpack
 choco install nmap
-choco install nodejs
 choco install notepadplusplus
 choco install nuget.commandline
 choco install nugetpackageexplorer
 choco install nvm
 choco install obs-studio
-choco install office365proplus
 choco install opencover.portable
+choco install openjdk
 choco install openssl
-choco install openvpn
+choco install openvpn-connect
 choco install packer
 choco install paket
 choco install pester
 choco install pgadmin4
+choco install podman-cli
+choco install podman-desktop
 choco install poshgit
 choco install postman
-choco install python3
-choco install r.project
-choco install r.studio
+choco install powerbi
+choco install powerbi-reportbuilder
+choco install powershell-core
+choco install prometheus-windows-exporter.install
+choco install psql
+choco install psqlodbc
+choco install putty.portable
+choco install pyenv-win
+choco install python314
+choco install python313
+choco install qemu
 choco install reportgenerator.portable
 choco install resharper-platform
+choco install rust
+choco install rust-analyzer
+choco install rust-ms
+choco install seq
 choco install slack
+choco install spring-boot-cli
 choco install sql-server-management-studio
 choco install sysinternals
+choco install taildotnet
+choco install tailscale
 choco install teamviewer
+choco install telegram
+choco install temurin17
+choco install temurin21
 choco install terraform
+choco install terraformer
+choco install tfsec
 choco install tortoisegit
+choco install trivy
 choco install unzip
-choco install vault
 choco install vscode
-choco install xmlexplorer
+choco install windirstat
+choco install wingetcreate
 choco install winscp
 choco install winsshterm
 choco install wireshark
 choco install yarn
+choco install yt-dlp
 choco install zap
+choco install zip
 choco install zoom
 
 # Visual Studio and related components
 choco install visualstudio-installer
-choco install visualstudio2019professional
-choco install visualstudio2019buildtools
-choco install visualstudio2019teamexplorer
-choco install visualstudio2019testagent
-choco install visualstudio2019testcontroller
-choco install visualstudio-2019-remotetools
+choco install visualstudio2022professional
+choco install visualstudio2022buildtools
+choco install visualstudio2022testagent
+choco install visualstudio2022testcontroller
+choco install visualstudio-2022-remotetools
 
-choco install visualstudio2019-workload-azure
-choco install visualstudio2019-workload-azurebuildtools
-choco install visualstudio2019-workload-data
-choco install visualstudio2019-workload-databuildtools
-choco install visualstudio2019-workload-datascience
-choco install visualstudio2019-workload-manageddesktop
-choco install visualstudio2019-workload-manageddesktopbuildtools
-choco install visualstudio2019-workload-managedgame
-choco install visualstudio2019-workload-nativecrossplat
-choco install visualstudio2019-workload-netcorebuildtools
-choco install visualstudio2019-workload-netcoretools
-choco install visualstudio2019-workload-netcrossplat
-choco install visualstudio2019-workload-netweb
-choco install visualstudio2019-workload-node
-choco install visualstudio2019-workload-office
-choco install visualstudio2019-workload-officebuildtools
-choco install visualstudio2019-workload-python
-choco install visualstudio2019-workload-universal
-choco install visualstudio2019-workload-visualstudioextension
-choco install visualstudio2019-workload-webbuildtools
-
-# Create environment variables
-[environment]::SetEnvironmentVariable("CodeCoverage","C:\Program Files (x86)\Microsoft Visual Studio\2019\TestAgent\Team Tools\Dynamic Code Coverage Tools","Machine")
-[environment]::SetEnvironmentVariable("JAVA_HOME","C:\Program Files\Java\jdk-15.0.1\","Machine")
-[environment]::SetEnvironmentVariable("MSBUILD_HOME","C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\MSBuild\15.0\Bin","Machine")
-[environment]::SetEnvironmentVariable("OpenCover","C:\ProgramData\chocolatey\lib\opencover.portable\tools","Machine")
-[environment]::SetEnvironmentVariable("ReportGenerator","C:\ProgramData\chocolatey\lib\reportgenerator.portable\tools","Machine")
-[environment]::SetEnvironmentVariable("SSHAGENT_HOME","C:\WINDOWS\system32\OpenSSH","Machine")
-[environment]::SetEnvironmentVariable("VSTest","C:\Program Files (x86)\Microsoft Visual Studio\2019\TestAgent\Common7\IDE\CommonExtensions\Microsoft\TestWindow","Machine")
-
-$oldpath = [environment]::GetEnvironmentVariable("PATH", "Machine")
-$newpath = $oldpath + ";%CodeCoverage%;%JAVA_HOME%;%MSBUILD_HOME%;%OpenCover%;%ReportGenerator%;%VSTest%"
-[environment]::SetEnvironmentVariable("PATH", "$newpath", "Machine")
+choco install visualstudio2022-workload-azure
+choco install visualstudio2022-workload-azurebuildtools
+choco install visualstudio2022-workload-data
+choco install visualstudio2022-workload-databuildtools
+choco install visualstudio2022-workload-datascience
+choco install visualstudio2022-workload-manageddesktop
+choco install visualstudio2022-workload-manageddesktopbuildtools
+choco install visualstudio2022-workload-managedgame
+choco install visualstudio2022-workload-nativecrossplat
+choco install visualstudio2022-workload-netcorebuildtools
+choco install visualstudio2022-workload-netcoretools
+choco install visualstudio2022-workload-netcrossplat
+choco install visualstudio2022-workload-netweb
+choco install visualstudio2022-workload-node
+choco install visualstudio2022-workload-office
+choco install visualstudio2022-workload-officebuildtools
+choco install visualstudio2022-workload-python
+choco install visualstudio2022-workload-universal
+choco install visualstudio2022-workload-visualstudioextension
+choco install visualstudio2022-workload-webbuildtools
 
 # Install AWS ECS Tools
 dotnet tool install -g Amazon.ECS.Tools
 
-# Install AWS Lambda Tools 
+# Install AWS Lambda Tools
 dotnet tool install -g Amazon.Lambda.Tools
 
 # Install Coverlet
@@ -206,7 +243,7 @@ dotnet tool install -g powershell
 dotnet tool install -g reportgenerator
 
 # Install XUnit CLI
-dotnet tool install -g xunit-cli --add-source https://www.myget.org/F/natemcmaster/api/v3/index.json 
+dotnet tool install -g xunit-cli
 
 # Python specific tools
 pip install aws-shell
